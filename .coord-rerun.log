@@ -1,0 +1,9 @@
+$ NODE_ENV=test jest --forceExit --testTimeout=20000 --bail "--bail=0" "--silent" "src/lib/agent-runtime/__tests__/socialAutonomyClient.test.ts" "src/lib/agent-runtime/__tests__/threadsClient.test.ts"
+PASS iOS src/lib/agent-runtime/__tests__/socialAutonomyClient.test.ts
+PASS iOS src/lib/agent-runtime/__tests__/threadsClient.test.ts
+
+Test Suites: 2 passed, 2 total
+Tests:       61 passed, 61 total
+Snapshots:   0 total
+Time:        2.971 s
+Force exiting Jest: Have you considered using `--detectOpenHandles` to detect async operations that kept running after all tests finished?

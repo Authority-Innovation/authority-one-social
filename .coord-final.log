@@ -1,0 +1,291 @@
+$ NODE_ENV=test jest --forceExit --testTimeout=20000 --bail "--bail=0" "--silent"
+FAIL iOS src/lib/agent-runtime/__tests__/socialAutonomyClient.test.ts
+  ● Test suite failed to run
+
+    jest: failed to read cache file: C:/Users/ellio/AppData/Local/Temp/jest/jest-transform-cache-9a2d58561feadcd24b8bed79d9159876-79ef2876fae7ca75eedb2aa53dc48338/42/requestJoin_426a2e9428c531468b983bebee80a3d4
+    Failure message: EPERM: operation not permitted, open 'C:\Users\ellio\AppData\Local\Temp\jest\jest-transform-cache-9a2d58561feadcd24b8bed79d9159876-79ef2876fae7ca75eedb2aa53dc48338\42\requestJoin_426a2e9428c531468b983bebee80a3d4'
+
+    [0m [90m 1 |[39m [36mimport[39m {type [33mInsets[39m[33m,[39m [33mPlatform[39m} [36mfrom[39m [32m'react-native'[39m
+    [31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m {type [33mAppBskyActorDefs[39m[33m,[39m [33mBSKY_LABELER_DID[39m} [36mfrom[39m [32m'@atproto/api'[39m
+     [90m   |[39m [31m[1m^[22m[39m
+     [90m 3 |[39m
+     [90m 4 |[39m [36mimport[39m {type [33mProxyHeaderValue[39m} [36mfrom[39m [32m'#/state/session/agent'[39m
+     [90m 5 |[39m [36mimport[39m {[33mBLUESKY_PROXY_DID[39m[33m,[39m [33mCHAT_PROXY_DID[39m[33m,[39m [33mIS_DEV[39m} [36mfrom[39m [32m'#/env'[39m[0m
+
+      at readCacheFile (node_modules/@jest/transform/build/ScriptTransformer.js:941:21)
+      at readCodeCacheFile (node_modules/@jest/transform/build/ScriptTransformer.js:885:19)
+      at ScriptTransformer.transformSource (node_modules/@jest/transform/build/ScriptTransformer.js:528:39)
+      at ScriptTransformer._transformAndBuildScript (node_modules/@jest/transform/build/ScriptTransformer.js:674:40)
+      at ScriptTransformer.transform (node_modules/@jest/transform/build/ScriptTransformer.js:726:19)
+      at Object.require (node_modules/@atproto/api/src/client/index.ts:201:1)
+      at Object.require (node_modules/@atproto/api/src/index.ts:18:1)
+      at require (src/lib/constants.ts:2:1)
+      at Object.BSKY_LABELER_DID (src/lib/constants.ts:317:23)
+      at Object.require (src/lib/agent-runtime/config.ts:1:1)
+      at Object.require (src/lib/agent-runtime/socialAutonomyClient.ts:3:1)
+      at Object.require (src/lib/agent-runtime/__tests__/socialAutonomyClient.test.ts:4:1)
+
+FAIL iOS src/lib/agent-runtime/__tests__/threadsClient.test.ts
+  ● Test suite failed to run
+
+    jest: failed to cache transform results in: C:/Users/ellio/AppData/Local/Temp/jest/jest-transform-cache-9a2d58561feadcd24b8bed79d9159876-79ef2876fae7ca75eedb2aa53dc48338/42/requestJoin_426a2e9428c531468b983bebee80a3d4
+    Failure message: EPERM: operation not permitted, rename 'C:\Users\ellio\AppData\Local\Temp\jest\jest-transform-cache-9a2d58561feadcd24b8bed79d9159876-79ef2876fae7ca75eedb2aa53dc48338\42\requestJoin_426a2e9428c531468b983bebee80a3d4.2208844986' -> 'C:\Users\ellio\AppData\Local\Temp\jest\jest-transform-cache-9a2d58561feadcd24b8bed79d9159876-79ef2876fae7ca75eedb2aa53dc48338\42\requestJoin_426a2e9428c531468b983bebee80a3d4'
+
+    [0m [90m 1 |[39m [36mimport[39m {type [33mInsets[39m[33m,[39m [33mPlatform[39m} [36mfrom[39m [32m'react-native'[39m
+    [31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m {type [33mAppBskyActorDefs[39m[33m,[39m [33mBSKY_LABELER_DID[39m} [36mfrom[39m [32m'@atproto/api'[39m
+     [90m   |[39m [31m[1m^[22m[39m
+     [90m 3 |[39m
+     [90m 4 |[39m [36mimport[39m {type [33mProxyHeaderValue[39m} [36mfrom[39m [32m'#/state/session/agent'[39m
+     [90m 5 |[39m [36mimport[39m {[33mBLUESKY_PROXY_DID[39m[33m,[39m [33mCHAT_PROXY_DID[39m[33m,[39m [33mIS_DEV[39m} [36mfrom[39m [32m'#/env'[39m[0m
+
+      at writeFileSync (node_modules/write-file-atomic/lib/index.js:252:8)
+      at writeCacheFile (node_modules/@jest/transform/build/ScriptTransformer.js:908:33)
+      at writeCodeCacheFile (node_modules/@jest/transform/build/ScriptTransformer.js:875:3)
+      at ScriptTransformer._buildTransformResult (node_modules/@jest/transform/build/ScriptTransformer.js:514:5)
+      at ScriptTransformer.transformSource (node_modules/@jest/transform/build/ScriptTransformer.js:554:17)
+      at ScriptTransformer._transformAndBuildScript (node_modules/@jest/transform/build/ScriptTransformer.js:674:40)
+      at ScriptTransformer.transform (node_modules/@jest/transform/build/ScriptTransformer.js:726:19)
+      at Object.require (node_modules/@atproto/api/src/client/index.ts:201:1)
+      at Object.require (node_modules/@atproto/api/src/index.ts:18:1)
+      at require (src/lib/constants.ts:2:1)
+      at Object.BSKY_LABELER_DID (src/lib/constants.ts:317:23)
+      at Object.require (src/lib/agent-runtime/config.ts:1:1)
+      at Object.require (src/lib/agent-runtime/chatClient.ts:5:1)
+      at Object.require (src/lib/agent-runtime/threadsClient.ts:8:1)
+      at Object.require (src/lib/agent-runtime/__tests__/threadsClient.test.ts:4:1)
+
+PASS iOS eslint/__tests__/avoid-unwrapped-text.test.js
+PASS iOS eslint/__tests__/lingui-msg-rule.test.js
+PASS iOS src/logger/__tests__/logger.test.ts
+PASS iOS src/screens/GameRoom/__tests__/ChessBoard.assist.test.tsx
+PASS iOS src/lib/agent-runtime/__tests__/chatClient.test.ts
+PASS iOS src/screens/AgentChat/__tests__/useAgentChat.decide.test.tsx
+PASS iOS src/screens/GameRoom/__tests__/checkers.test.ts
+PASS iOS src/lib/agent-runtime/__tests__/publicChatClient.test.ts
+PASS iOS src/lib/agent-runtime/__tests__/agentPostsClient.test.ts
+PASS iOS src/lib/agent-runtime/__tests__/approvals.test.ts
+PASS iOS src/lib/hooks/__tests__/useTimeAgo.test.ts
+PASS iOS src/features/agentGrid/__tests__/AgentGrid.test.tsx
+PASS iOS src/lib/photoContext/__tests__/derive.test.ts
+PASS iOS src/lib/__tests__/persisted-query-storage.test.ts
+PASS iOS src/lib/photoContext/__tests__/sceneTags.test.ts
+PASS iOS src/alf/__tests__/themes-authority-one.test.ts
+PASS iOS src/alf/util/colorGeneration.test.ts
+PASS iOS src/lib/contextEngine/__tests__/derive.test.ts
+PASS iOS src/screens/AgentChat/__tests__/useAgentChat.hydrate.test.tsx
+PASS iOS src/lib/contextEngine/__tests__/background.test.ts
+PASS iOS src/lib/contextEngine/__tests__/noBackgroundLocationShipped.test.ts
+PASS iOS src/components/PolicyUpdateOverlay/__tests__/useAnnouncementState.test.ts
+PASS iOS src/state/contextEngine/__tests__/SOC-01.accountSwitch.test.tsx
+PASS iOS src/analytics/identifiers/session.test.ts
+PASS iOS src/lib/agent-runtime/__tests__/conversationsClient.test.ts (33.149 s)
+PASS iOS src/lib/agent-runtime/__tests__/voicesClient.test.ts (11.925 s)
+PASS iOS src/screens/AgentChat/__tests__/MessageBubble.links.test.ts (33.488 s)
+PASS iOS src/lib/agent-runtime/__tests__/poiClient.test.ts (11.405 s)
+PASS iOS src/state/queries/usePostThread/__tests__/compat.test.ts (33.556 s)
+PASS iOS src/screens/Settings/VoiceSettings/__tests__/previewController.test.ts
+PASS iOS src/lib/agent-runtime/__tests__/voiceLibraryClient.test.ts (33.596 s)
+PASS iOS src/lib/agent-runtime/__tests__/contextClient.test.ts (33.719 s)
+PASS iOS src/lib/agent-runtime/__tests__/videoUploadClient.test.ts (33.743 s)
+PASS iOS src/lib/agent-runtime/__tests__/assetsClient.test.ts (33.667 s)
+PASS iOS src/lib/agent-runtime/__tests__/personasClient.test.ts (33.732 s)
+PASS iOS src/lib/agent-runtime/__tests__/voiceLibraryTransport.test.ts (33.632 s)
+PASS iOS src/lib/agent-runtime/__tests__/imageUploadClient.test.ts (33.676 s)
+PASS iOS src/lib/agent-runtime/__tests__/agentsClient.test.ts (33.814 s)
+PASS iOS src/lib/agent-runtime/__tests__/knowledgeClient.test.ts (33.69 s)
+PASS iOS src/state/queries/__tests__/knowledgeBase.test.tsx (33.781 s)
+PASS iOS src/lib/agent-runtime/__tests__/SOC-02.publicBearer.test.ts
+PASS iOS __tests__/lib/images.test.ts (33.876 s)
+PASS iOS __tests__/lib/strings/url-helpers.test.ts (33.977 s)
+PASS iOS src/state/photoContext/__tests__/SOC-01.accountScope.test.ts
+PASS iOS src/state/contextEngine/__tests__/openDwell.test.ts
+PASS iOS src/state/contextEngine/__tests__/store.test.ts
+PASS iOS src/state/contextEngine/__tests__/SOC-01.accountScope.test.ts
+PASS iOS src/state/contextEngine/__tests__/SOC-01.providerPlacement.test.ts
+PASS iOS src/lib/agent-runtime/__tests__/billingClient.test.ts
+PASS iOS __tests__/lib/strings/mention-manip.test.ts
+PASS iOS src/lib/supabase/__tests__/client.test.ts
+PASS iOS src/components/Post/Embed/StandardSiteEmbed/utils.test.ts
+PASS iOS src/screens/AgentChat/__tests__/chatImageLightbox.test.ts
+PASS iOS src/screens/GameRoom/__tests__/tictactoe.test.ts
+PASS iOS __tests__/lib/email.test.ts
+PASS iOS src/screens/Settings/PersonaSettings/__tests__/fiction.test.ts
+PASS iOS src/screens/AgentChat/__tests__/useAgentChat.transportError.test.tsx
+PASS iOS src/lib/agent-runtime/__tests__/usageClient.test.ts
+PASS iOS src/screens/Settings/PersonaSettings/__tests__/editTarget.test.ts
+PASS iOS src/lib/agent-runtime/__tests__/feedClient.test.ts
+PASS iOS src/lib/api/__tests__/normalize-blob-refs.test.ts (34.51 s)
+PASS iOS src/lib/__tests__/parseLinkingUrl.test.ts
+PASS iOS src/screens/ForYou/__tests__/sources.test.ts
+PASS iOS src/lib/agent-runtime/__tests__/photoContextClient.test.ts
+PASS iOS src/lib/agent-runtime/__tests__/historyClient.test.ts
+PASS iOS src/features/inviteFriends/urls.test.ts
+PASS iOS src/screens/GameRoom/__tests__/mockBoardClients.test.ts
+PASS iOS src/screens/AgentChat/__tests__/zprobe.test.ts
+PASS iOS __tests__/lib/async/bundle.test.ts
+PASS iOS src/screens/ForYou/__tests__/signals.test.ts
+PASS iOS src/components/PostControls/PostMenu/__tests__/editAgentPostImages.test.ts
+PASS iOS src/screens/Search/__tests__/utils.test.ts
+PASS iOS src/alf/util/__tests__/colors.test.ts
+PASS iOS src/lib/agent-runtime/__tests__/personasFiction.test.ts
+PASS iOS __tests__/lib/link-meta.test.ts
+PASS iOS src/screens/AgentChat/__tests__/headerTitleStyle.test.ts
+PASS iOS src/screens/AgentChat/__tests__/agentDisplayName.test.ts
+PASS iOS src/screens/ForYou/__tests__/normalize.test.ts
+PASS iOS src/screens/GameRoom/__tests__/gameoverPanel.test.ts
+PASS iOS src/lib/skins/__tests__/skins.test.ts
+PASS iOS src/screens/AgentChat/__tests__/attachment.test.ts
+PASS iOS src/analytics/metrics/client.test.ts
+PASS iOS functions/__tests__/spa-fallback.test.js
+PASS iOS src/screens/GameRoom/__tests__/assistPanel.test.ts (35.292 s)
+PASS iOS src/screens/AgentChat/__tests__/composerOffset.test.ts
+PASS iOS src/screens/ForYou/__tests__/ranking.test.ts
+PASS iOS src/alf/fonts-authority-one.test.ts
+PASS iOS __tests__/lib/numbers.test.ts
+PASS iOS src/lib/agent-runtime/__tests__/authToken.test.ts
+PASS iOS src/screens/AgentChat/__tests__/channelBadge.test.ts
+PASS iOS src/screens/ForYou/__tests__/feedPager.test.ts
+PASS iOS src/screens/ForYou/__tests__/youtube.test.ts
+PASS iOS src/features/inviteFriends/themes.test.ts
+PASS iOS src/screens/AgentChat/__tests__/speechEndpointer.test.ts
+PASS iOS src/lib/agent-runtime/__tests__/tts.test.ts
+PASS iOS src/screens/AgentChat/__tests__/useAgentChat.merge.test.ts
+PASS iOS src/screens/GameRoom/__tests__/connectFour.test.ts
+PASS iOS src/screens/GameRoom/__tests__/series.test.ts
+PASS iOS src/screens/GameRoom/__tests__/liveGameClient.test.ts (35.538 s)
+PASS iOS src/state/queries/__tests__/agent-threads.test.ts
+PASS iOS src/screens/ForYou/__tests__/renderer.test.ts
+PASS iOS src/screens/GameRoom/__tests__/gameClient.test.ts (35.624 s)
+PASS iOS src/screens/AgentChat/__tests__/composerPlaceholder.test.ts
+PASS iOS src/storage/__tests__/index.test.ts
+PASS iOS src/state/messages/__tests__/convo.test.ts
+PASS iOS src/screens/AgentChat/__tests__/ApprovalCard.test.tsx
+PASS iOS src/screens/Settings/__tests__/skinPicker.test.ts
+PASS iOS __tests__/lib/strings/handles.test.ts
+PASS iOS src/screens/GameRoom/__tests__/mockStoryClient.test.ts
+PASS iOS src/screens/AgentChat/__tests__/MessageBubble.test.ts
+PASS iOS src/locale/__tests__/helpers.test.ts
+PASS iOS src/screens/GameRoom/__tests__/chess.test.ts
+PASS iOS src/lib/agent-runtime/__tests__/talkToAgentVisibility.test.ts
+PASS iOS src/screens/AgentChat/__tests__/attribution.test.ts
+PASS iOS src/lib/strings/__tests__/embed-player.test.ts
+PASS iOS src/logger/__tests__/logDump.test.ts
+PASS iOS src/lib/media/__tests__/imageDownloadFilename.test.ts
+PASS iOS src/screens/ForYou/__tests__/insets.test.ts
+PASS iOS src/features/agentGrid/__tests__/util.test.ts
+PASS iOS src/screens/ForYou/__tests__/blend.test.ts
+PASS iOS __tests__/lib/errors.test.ts
+FAIL iOS __tests__/lib/string.test.ts
+  ● Test suite failed to run
+
+    Cannot find module '../../src/locale/locales/en/messages' from '__tests__/lib/string.test.ts'
+
+    However, Jest was able to find:
+    	'../../src/locale/locales/en/messages.po'
+
+    You might want to include a file extension in your import, or update your 'moduleFileExtensions', which is currently ['ts', 'tsx', 'js', 'jsx', 'json', 'node'].
+
+    See https://jestjs.io/docs/configuration#modulefileextensions-arraystring
+
+    [0m [90m  8 |[39m   parseStarterPackUri[33m,[39m
+     [90m  9 |[39m } [36mfrom[39m [32m'#/lib/strings/starter-pack'[39m
+    [31m[1m>[22m[39m[90m 10 |[39m [36mimport[39m {messages} [36mfrom[39m [32m'#/locale/locales/en/messages'[39m
+     [90m    |[39m [31m[1m^[22m[39m
+     [90m 11 |[39m [36mimport[39m {klipyUrlToBskyGifUrl} [36mfrom[39m [32m'#/features/gifPicker/utils'[39m
+     [90m 12 |[39m [36mimport[39m {cleanError} [36mfrom[39m [32m'../../src/lib/strings/errors'[39m
+     [90m 13 |[39m [36mimport[39m {createFullHandle[33m,[39m makeValidHandle} [36mfrom[39m [32m'../../src/lib/strings/handles'[39m[0m
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/resolver.js:427:11)
+      at Object.require (__tests__/lib/string.test.ts:10:1)
+
+PASS iOS src/screens/AgentChat/__tests__/voiceConversationMachine.test.ts
+PASS iOS src/state/session/__tests__/session-test.ts (37.469 s)
+PASS iOS src/lib/api/__tests__/post.videoEmbed.test.ts (83.322 s)
+A worker process has failed to exit gracefully and has been force exited. This is likely caused by tests leaking due to improper teardown. Try running with --detectOpenHandles to find leaks. Active timers can also cause this, ensure that .unref() was called on them.
+
+Summary of all failing tests
+FAIL src/lib/agent-runtime/__tests__/socialAutonomyClient.test.ts
+  ● Test suite failed to run
+
+    jest: failed to read cache file: C:/Users/ellio/AppData/Local/Temp/jest/jest-transform-cache-9a2d58561feadcd24b8bed79d9159876-79ef2876fae7ca75eedb2aa53dc48338/42/requestJoin_426a2e9428c531468b983bebee80a3d4
+    Failure message: EPERM: operation not permitted, open 'C:\Users\ellio\AppData\Local\Temp\jest\jest-transform-cache-9a2d58561feadcd24b8bed79d9159876-79ef2876fae7ca75eedb2aa53dc48338\42\requestJoin_426a2e9428c531468b983bebee80a3d4'
+
+    [0m [90m 1 |[39m [36mimport[39m {type [33mInsets[39m[33m,[39m [33mPlatform[39m} [36mfrom[39m [32m'react-native'[39m
+    [31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m {type [33mAppBskyActorDefs[39m[33m,[39m [33mBSKY_LABELER_DID[39m} [36mfrom[39m [32m'@atproto/api'[39m
+     [90m   |[39m [31m[1m^[22m[39m
+     [90m 3 |[39m
+     [90m 4 |[39m [36mimport[39m {type [33mProxyHeaderValue[39m} [36mfrom[39m [32m'#/state/session/agent'[39m
+     [90m 5 |[39m [36mimport[39m {[33mBLUESKY_PROXY_DID[39m[33m,[39m [33mCHAT_PROXY_DID[39m[33m,[39m [33mIS_DEV[39m} [36mfrom[39m [32m'#/env'[39m[0m
+
+      at readCacheFile (node_modules/@jest/transform/build/ScriptTransformer.js:941:21)
+      at readCodeCacheFile (node_modules/@jest/transform/build/ScriptTransformer.js:885:19)
+      at ScriptTransformer.transformSource (node_modules/@jest/transform/build/ScriptTransformer.js:528:39)
+      at ScriptTransformer._transformAndBuildScript (node_modules/@jest/transform/build/ScriptTransformer.js:674:40)
+      at ScriptTransformer.transform (node_modules/@jest/transform/build/ScriptTransformer.js:726:19)
+      at Object.require (node_modules/@atproto/api/src/client/index.ts:201:1)
+      at Object.require (node_modules/@atproto/api/src/index.ts:18:1)
+      at require (src/lib/constants.ts:2:1)
+      at Object.BSKY_LABELER_DID (src/lib/constants.ts:317:23)
+      at Object.require (src/lib/agent-runtime/config.ts:1:1)
+      at Object.require (src/lib/agent-runtime/socialAutonomyClient.ts:3:1)
+      at Object.require (src/lib/agent-runtime/__tests__/socialAutonomyClient.test.ts:4:1)
+
+FAIL src/lib/agent-runtime/__tests__/threadsClient.test.ts
+  ● Test suite failed to run
+
+    jest: failed to cache transform results in: C:/Users/ellio/AppData/Local/Temp/jest/jest-transform-cache-9a2d58561feadcd24b8bed79d9159876-79ef2876fae7ca75eedb2aa53dc48338/42/requestJoin_426a2e9428c531468b983bebee80a3d4
+    Failure message: EPERM: operation not permitted, rename 'C:\Users\ellio\AppData\Local\Temp\jest\jest-transform-cache-9a2d58561feadcd24b8bed79d9159876-79ef2876fae7ca75eedb2aa53dc48338\42\requestJoin_426a2e9428c531468b983bebee80a3d4.2208844986' -> 'C:\Users\ellio\AppData\Local\Temp\jest\jest-transform-cache-9a2d58561feadcd24b8bed79d9159876-79ef2876fae7ca75eedb2aa53dc48338\42\requestJoin_426a2e9428c531468b983bebee80a3d4'
+
+    [0m [90m 1 |[39m [36mimport[39m {type [33mInsets[39m[33m,[39m [33mPlatform[39m} [36mfrom[39m [32m'react-native'[39m
+    [31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m {type [33mAppBskyActorDefs[39m[33m,[39m [33mBSKY_LABELER_DID[39m} [36mfrom[39m [32m'@atproto/api'[39m
+     [90m   |[39m [31m[1m^[22m[39m
+     [90m 3 |[39m
+     [90m 4 |[39m [36mimport[39m {type [33mProxyHeaderValue[39m} [36mfrom[39m [32m'#/state/session/agent'[39m
+     [90m 5 |[39m [36mimport[39m {[33mBLUESKY_PROXY_DID[39m[33m,[39m [33mCHAT_PROXY_DID[39m[33m,[39m [33mIS_DEV[39m} [36mfrom[39m [32m'#/env'[39m[0m
+
+      at writeFileSync (node_modules/write-file-atomic/lib/index.js:252:8)
+      at writeCacheFile (node_modules/@jest/transform/build/ScriptTransformer.js:908:33)
+      at writeCodeCacheFile (node_modules/@jest/transform/build/ScriptTransformer.js:875:3)
+      at ScriptTransformer._buildTransformResult (node_modules/@jest/transform/build/ScriptTransformer.js:514:5)
+      at ScriptTransformer.transformSource (node_modules/@jest/transform/build/ScriptTransformer.js:554:17)
+      at ScriptTransformer._transformAndBuildScript (node_modules/@jest/transform/build/ScriptTransformer.js:674:40)
+      at ScriptTransformer.transform (node_modules/@jest/transform/build/ScriptTransformer.js:726:19)
+      at Object.require (node_modules/@atproto/api/src/client/index.ts:201:1)
+      at Object.require (node_modules/@atproto/api/src/index.ts:18:1)
+      at require (src/lib/constants.ts:2:1)
+      at Object.BSKY_LABELER_DID (src/lib/constants.ts:317:23)
+      at Object.require (src/lib/agent-runtime/config.ts:1:1)
+      at Object.require (src/lib/agent-runtime/chatClient.ts:5:1)
+      at Object.require (src/lib/agent-runtime/threadsClient.ts:8:1)
+      at Object.require (src/lib/agent-runtime/__tests__/threadsClient.test.ts:4:1)
+
+FAIL __tests__/lib/string.test.ts
+  ● Test suite failed to run
+
+    Cannot find module '../../src/locale/locales/en/messages' from '__tests__/lib/string.test.ts'
+
+    However, Jest was able to find:
+    	'../../src/locale/locales/en/messages.po'
+
+    You might want to include a file extension in your import, or update your 'moduleFileExtensions', which is currently ['ts', 'tsx', 'js', 'jsx', 'json', 'node'].
+
+    See https://jestjs.io/docs/configuration#modulefileextensions-arraystring
+
+    [0m [90m  8 |[39m   parseStarterPackUri[33m,[39m
+     [90m  9 |[39m } [36mfrom[39m [32m'#/lib/strings/starter-pack'[39m
+    [31m[1m>[22m[39m[90m 10 |[39m [36mimport[39m {messages} [36mfrom[39m [32m'#/locale/locales/en/messages'[39m
+     [90m    |[39m [31m[1m^[22m[39m
+     [90m 11 |[39m [36mimport[39m {klipyUrlToBskyGifUrl} [36mfrom[39m [32m'#/features/gifPicker/utils'[39m
+     [90m 12 |[39m [36mimport[39m {cleanError} [36mfrom[39m [32m'../../src/lib/strings/errors'[39m
+     [90m 13 |[39m [36mimport[39m {createFullHandle[33m,[39m makeValidHandle} [36mfrom[39m [32m'../../src/lib/strings/handles'[39m[0m
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/resolver.js:427:11)
+      at Object.require (__tests__/lib/string.test.ts:10:1)
+
+
+Test Suites: 3 failed, 124 passed, 127 total
+Tests:       2 skipped, 29 todo, 1298 passed, 1329 total
+Snapshots:   23 passed, 23 total
+Time:        84.945 s, estimated 89 s
+Force exiting Jest: Have you considered using `--detectOpenHandles` to detect async operations that kept running after all tests finished?
+[ELIFECYCLE] Test failed. See above for more details.

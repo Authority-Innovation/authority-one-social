@@ -1,0 +1,14 @@
+$ NODE_ENV=test jest --forceExit --testTimeout=20000 --bail "--bail=0" "SOC-01" "src/state/contextEngine"
+PASS iOS src/state/contextEngine/__tests__/SOC-01.providerPlacement.test.ts
+PASS iOS src/state/contextEngine/__tests__/SOC-01.accountScope.test.ts
+PASS iOS src/state/contextEngine/__tests__/store.test.ts
+PASS iOS src/state/contextEngine/__tests__/openDwell.test.ts
+PASS iOS src/state/photoContext/__tests__/SOC-01.accountScope.test.ts
+PASS iOS src/state/contextEngine/__tests__/SOC-01.accountSwitch.test.tsx
+
+Test Suites: 6 passed, 6 total
+Tests:       27 passed, 27 total
+Snapshots:   0 total
+Time:        2.022 s, estimated 3 s
+Ran all test suites matching /SOC-01|src\\state\\contextEngine/i.
+Force exiting Jest: Have you considered using `--detectOpenHandles` to detect async operations that kept running after all tests finished?

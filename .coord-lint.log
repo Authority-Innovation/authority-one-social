@@ -1,0 +1,168 @@
+$ eslint --cache --quiet src modules
+Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+
+C:\ao\worktrees\587f7e8c-fix-high-25-26-authority\src\lib\supabase\__tests__\client.test.ts
+  5:42  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  5:60  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  6:46  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  6:64  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\ao\worktrees\587f7e8c-fix-high-25-26-authority\src\lib\supabase\client.ts
+  26:14  error  This assertion is unnecessary since the receiver accepts the original type of the expression  @typescript-eslint/no-unnecessary-type-assertion
+
+C:\ao\worktrees\587f7e8c-fix-high-25-26-authority\src\locale\i18n.web.ts
+   20:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+   27:54  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+   34:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+   41:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+   48:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+   55:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+   62:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+   69:56  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+   76:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+   83:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+   90:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+   97:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  104:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  111:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  117:68  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  122:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  129:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  136:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  143:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  149:68  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  154:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  161:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  168:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  175:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  182:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  188:68  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  193:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  200:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  207:56  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  214:56  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  221:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  228:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  235:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  242:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  249:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  256:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  263:53  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  270:56  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  277:56  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  284:56  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+  290:68  error  Unsafe member access .messages on an `any` value  @typescript-eslint/no-unsafe-member-access
+
+C:\ao\worktrees\587f7e8c-fix-high-25-26-authority\src\screens\AgentChat\__tests__\ApprovalCard.test.tsx
+  19:1  error  Do not import Node.js builtin module "fs"    import-x/no-nodejs-modules
+  20:1  error  Do not import Node.js builtin module "path"  import-x/no-nodejs-modules
+
+C:\ao\worktrees\587f7e8c-fix-high-25-26-authority\src\screens\AgentChat\__tests__\MessageBubble.links.test.ts
+  27:1  error  Do not import Node.js builtin module "fs"    import-x/no-nodejs-modules
+  27:1  error  Run autofix to sort these imports!           simple-import-sort/imports
+  28:1  error  Do not import Node.js builtin module "path"  import-x/no-nodejs-modules
+
+C:\ao\worktrees\587f7e8c-fix-high-25-26-authority\src\screens\AgentChat\__tests__\MessageBubble.test.ts
+  14:1  error  Do not import Node.js builtin module "fs"    import-x/no-nodejs-modules
+  14:1  error  Run autofix to sort these imports!           simple-import-sort/imports
+  15:1  error  Do not import Node.js builtin module "path"  import-x/no-nodejs-modules
+
+C:\ao\worktrees\587f7e8c-fix-high-25-26-authority\src\screens\AgentChat\__tests__\useAgentChat.transportError.test.tsx
+   45:65  error  Unexpected any. Specify a different type             @typescript-eslint/no-explicit-any
+   46:7   error  Unsafe call of an `any` typed value                  @typescript-eslint/no-unsafe-call
+   46:16  error  Unsafe member access .onError on an `any` value      @typescript-eslint/no-unsafe-member-access
+   70:65  error  Unexpected any. Specify a different type             @typescript-eslint/no-explicit-any
+   71:7   error  Unsafe call of an `any` typed value                  @typescript-eslint/no-unsafe-call
+   71:16  error  Unsafe member access .onError on an `any` value      @typescript-eslint/no-unsafe-member-access
+   89:65  error  Unexpected any. Specify a different type             @typescript-eslint/no-explicit-any
+   90:7   error  Unsafe call of an `any` typed value                  @typescript-eslint/no-unsafe-call
+   90:16  error  Unsafe member access .onError on an `any` value      @typescript-eslint/no-unsafe-member-access
+  104:69  error  Unexpected any. Specify a different type             @typescript-eslint/no-explicit-any
+  105:7   error  Unsafe call of an `any` typed value                  @typescript-eslint/no-unsafe-call
+  105:16  error  Unsafe member access .onError on an `any` value      @typescript-eslint/no-unsafe-member-access
+  113:49  error  Unexpected any. Specify a different type             @typescript-eslint/no-explicit-any
+  113:64  error  Unexpected any. Specify a different type             @typescript-eslint/no-explicit-any
+  115:18  error  Unsafe member access .text on an `any` value         @typescript-eslint/no-unsafe-member-access
+  116:7   error  Unsafe call of an `any` typed value                  @typescript-eslint/no-unsafe-call
+  116:16  error  Unsafe member access .onTextDelta on an `any` value  @typescript-eslint/no-unsafe-member-access
+  117:7   error  Unsafe call of an `any` typed value                  @typescript-eslint/no-unsafe-call
+  117:16  error  Unsafe member access .onDone on an `any` value       @typescript-eslint/no-unsafe-member-access
+  133:69  error  Unexpected any. Specify a different type             @typescript-eslint/no-explicit-any
+  134:7   error  Unsafe call of an `any` typed value                  @typescript-eslint/no-unsafe-call
+  134:16  error  Unsafe member access .onError on an `any` value      @typescript-eslint/no-unsafe-member-access
+  140:69  error  Unexpected any. Specify a different type             @typescript-eslint/no-explicit-any
+  141:7   error  Unsafe call of an `any` typed value                  @typescript-eslint/no-unsafe-call
+  141:16  error  Unsafe member access .onTextDelta on an `any` value  @typescript-eslint/no-unsafe-member-access
+  142:7   error  Unsafe call of an `any` typed value                  @typescript-eslint/no-unsafe-call
+  142:16  error  Unsafe member access .onDone on an `any` value       @typescript-eslint/no-unsafe-member-access
+
+C:\ao\worktrees\587f7e8c-fix-high-25-26-authority\src\screens\AgentChat\useVoiceConversation.ts
+    1:1   error  Run autofix to sort these imports!                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 simple-import-sort/imports
+   81:8   error  Error: Cannot access refs during render
+
+React refs are values that are not needed for rendering. Refs should only be accessed outside of render, such as in event handlers or effects. Accessing a ref value (the `current` property) during render can cause your component not to update as expected (https://react.dev/reference/react/useRef).
+
+C:\ao\worktrees\587f7e8c-fix-high-25-26-authority\src\screens\AgentChat\useVoiceConversation.ts:81:8
+  79 |   // onFinalUserUtterance → ENDPOINT. Created once.
+  80 |   const endpointerRef = useRef<SilenceEndpointer | null>(null)
+> 81 |   if (!endpointerRef.current) {
+     |        ^^^^^^^^^^^^^^^^^^^^^ Cannot access ref value during render
+  82 |     endpointerRef.current = createSilenceEndpointer({
+  83 |       onEndpoint: () => {
+  84 |         // Real speech then sustained silence → stop the mic; the engine stays alive
+
+To initialize a ref only once, check that the ref is null with the pattern `if (ref.current == null) { ref.current = ... }`                                                                                                                                                                                                                                                                                                                                 react-hooks/refs
+   82:53  error  Error: Cannot access refs during render
+
+React refs are values that are not needed for rendering. Refs should only be accessed outside of render, such as in event handlers or effects. Accessing a ref value (the `current` property) during render can cause your component not to update as expected (https://react.dev/reference/react/useRef).
+
+C:\ao\worktrees\587f7e8c-fix-high-25-26-authority\src\screens\AgentChat\useVoiceConversation.ts:82:53
+  80 |   const endpointerRef = useRef<SilenceEndpointer | null>(null)
+  81 |   if (!endpointerRef.current) {
+> 82 |     endpointerRef.current = createSilenceEndpointer({
+     |                                                     ^
+> 83 |       onEndpoint: () => {
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^
+> 84 |         // Real speech then sustained silence → stop the mic; the engine stays alive
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^
+> 85 |         // until we explicitly stop, so it's OUR silence window that ends the turn.
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^
+> 86 |         voiceRef.current?.stopListening()
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^
+> 87 |       },
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^
+> 88 |     })
+     | ^^^^^^ Passing a ref to a function may read its value during render
+  89 |   }
+  90 |
+  91 |   // ── command runner ────────────────────────────────────────────────────────  react-hooks/refs
+  165:3   error  Error: Cannot access refs during render
+
+React refs are values that are not needed for rendering. Refs should only be accessed outside of render, such as in event handlers or effects. Accessing a ref value (the `current` property) during render can cause your component not to update as expected (https://react.dev/reference/react/useRef).
+
+C:\ao\worktrees\587f7e8c-fix-high-25-26-authority\src\screens\AgentChat\useVoiceConversation.ts:165:3
+  163 |     },
+  164 |   })
+> 165 |   voiceRef.current = voice
+      |   ^^^^^^^^^^^^^^^^ Cannot update ref during render
+  166 |
+  167 |   // Turn finished (isStreaming fell) while thinking → speak the reply.
+  168 |   const wasStreamingRef = useRef(false)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       react-hooks/refs
+
+C:\ao\worktrees\587f7e8c-fix-high-25-26-authority\src\state\shell\color-mode.tsx
+  45:9  error  Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator  @typescript-eslint/no-floating-promises
+  49:9  error  Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator  @typescript-eslint/no-floating-promises
+  53:9  error  Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator  @typescript-eslint/no-floating-promises
+
+C:\ao\worktrees\587f7e8c-fix-high-25-26-authority\src\state\supabase\index.tsx
+   16:8  error  'default' import from 'react' is restricted. React is already in the global type namespace. Use named imports for runtime modules                                   no-restricted-imports
+  146:9  error  Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator  @typescript-eslint/no-floating-promises
+  148:9  error  Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator  @typescript-eslint/no-floating-promises
+  152:7  error  Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator  @typescript-eslint/no-floating-promises
+
+✖ 92 problems (92 errors, 0 warnings)
+  4 errors and 0 warnings potentially fixable with the `--fix` option.
+
+[ELIFECYCLE] Command failed with exit code 1.
