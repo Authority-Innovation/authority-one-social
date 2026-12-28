@@ -71,14 +71,15 @@ so the typed password is never captured.
 ## Steps (mirror the web harness)
 
 Use the same testIDs; on iOS they are accessibility identifiers, so Maestro
-selects them with `id:`.
+selects them with `id:`. The community is `ao-dev-test-2`: the dev community
+key was rotated on 29 Dec 2026, so the old `ao-dev-test` can no longer be read.
 
 | nn | step | Maestro |
 |---|---|---|
 | 00 | signin | `tapOn: {id: signInButton}`, `inputText` into `loginUsernameInput` / `loginPasswordInput`, `tapOn: {id: loginNextButton}` |
-| 01 | join | `openLink: one://c/ao-dev-test`; if `communityMemberBadge` visible -> already-member; else Join button, then the join screen (`one://c/ao-dev-test/join`): consent checkbox, `communityJoinAgreeButton`, `communityJoinSuccess`, `communityJoinGoButton` |
+| 01 | join | `openLink: one://c/ao-dev-test-2`; if `communityMemberBadge` visible -> already-member; else Join button, then the join screen (`one://c/ao-dev-test-2/join`): consent checkbox, `communityJoinAgreeButton`, `communityJoinSuccess`, `communityJoinGoButton` |
 | 02 | home | Home tab, `assertVisible: {id: communitySwitcher}` |
-| 03 | community-chip | `tapOn: {id: communityChip-ao-dev-test}` |
+| 03 | community-chip | `tapOn: {id: communityChip-ao-dev-test-2}` |
 | 04 | community-home | `communityHeader`, `communityMemberBadge` |
 | 05 | agent-card | `communityAgentCard` |
 | 06/07 | grant-on / grant-off | tap the switch in `communityAgentGrantRow` twice, asserting its checked state |

@@ -2,9 +2,12 @@
 
 A Playwright walk through the One web build (development-communities flags)
 against the **Dev** runtime, `authority-one-agent-runtime-dev`. It signs in as
-the devtest account, leaves `ao-dev-test` if it is a member, joins it again
+the devtest account, leaves `ao-dev-test-2` if it is a member, joins it again
 through the app's join screen, and clicks through the community home, agent card, agent grant,
 Members tab and composer, checking every screen as it goes.
+
+The target is `ao-dev-test-2` because the dev community key was rotated on
+29 Dec 2026, so the old `ao-dev-test` community can no longer be read.
 
 ```bash
 pnpm e2e:clickthrough
@@ -112,24 +115,24 @@ post author shown by handle.
 |---|---|---|
 | 00 | preflight | the served bundle carries the Dev runtime host |
 | 01 | signin | the login form closes |
-| 02 | leave | `SKIPPED` if not a member; else `POST /app/communities/ao-dev-test/leave` succeeds and the member badge is gone |
+| 02 | leave | `SKIPPED` if not a member; else `POST /app/communities/ao-dev-test-2/leave` succeeds and the member badge is gone |
 | 03 | join | joined through the app's join screen (`already-member` only with `CLICKTHROUGH_KEEP_MEMBERSHIP=1`) |
 | 04 | home | the community switcher is on Home |
-| 05 | community-chip | the `ao-dev-test` chip opens `/c/ao-dev-test` |
+| 05 | community-chip | the `ao-dev-test-2` chip opens `/c/ao-dev-test-2` |
 | 06 | community-home | header and member badge |
 | 07 | agent-card | the agent card is shown |
 | 08 | grant-on | the grant switch turns on, the runtime answers `on: true` |
 | 09 | grant-off | the switch turns off, the runtime answers `on: false` |
 | 10 | members-tab | the Members section is shown |
 | 11 | compose | the composer opens and takes text |
-| 12 | post | the runtime accepts `POST /app/communities/ao-dev-test/posts` |
+| 12 | post | the runtime accepts `POST /app/communities/ao-dev-test-2/posts` |
 | 13 | post-in-feed | the new post is in the community Posts list |
 | 14 | door-shapes | at least one timeline and one roster response were seen, all shape-checked |
 | 15 | admin-launch | `SKIPPED` without `DEVTEST_ADMIN_*`; else the admin launches the agent (or it already is) |
 
 Leave: so the join flow is exercised on every run, the run leaves first. The
 app has no leave UI yet, so this one step calls the door directly
-(`POST /app/communities/ao-dev-test/leave`) with the Authorization header the
+(`POST /app/communities/ao-dev-test-2/leave`) with the Authorization header the
 app itself just sent the Dev runtime (held in memory, redacted from every
 artifact, never printed). `CLICKTHROUGH_KEEP_MEMBERSHIP=1` skips the leave;
 join then reports `already-member` and the join flow is not exercised. The
@@ -138,7 +141,7 @@ report's notes say which mode the run used.
 Join: the app's own way in is tried first (the Join button on the community
 home). While that button still opens the holding sheet (`JoinConsentEntry`),
 the harness notes it in the report and joins through the join screen at
-`/c/ao-dev-test/join` - the real join UI, never an API call.
+`/c/ao-dev-test-2/join` - the real join UI, never an API call.
 
 An action that fails stops the flow (later steps: `not run`). A hard-check
 failure fails its step and the flow goes on.

@@ -13,7 +13,9 @@ import * as credsLib from './lib/creds'
 import * as reportLib from './lib/report'
 import * as runtimeGuardLib from './lib/runtimeGuard'
 
-const COMMUNITY_ID = 'ao-dev-test'
+// ao-dev-test-2: the dev community key was rotated on 29 Dec 2026, so the old
+// ao-dev-test community can no longer be read; the dev directory lists only this.
+const COMMUNITY_ID = 'ao-dev-test-2'
 const runId = process.env.CLICKTHROUGH_RUN_ID || reportLib.newRunId()
 const baseURL = process.env.CLICKTHROUGH_BASE_URL || 'http://localhost:19006'
 const runtimeOrigin = new URL(
@@ -28,7 +30,7 @@ const knownHandles: string[] = [creds.devtest?.handle, creds.admin?.handle]
   .map(h => h.replace(/^@/, ''))
 const shapes = checks.doorShapes()
 const runtimeGuard = runtimeGuardLib.createRuntimeGuard()
-// By default every run leaves ao-dev-test first so the join flow is exercised
+// By default every run leaves COMMUNITY_ID first so the join flow is exercised
 // each time. CLICKTHROUGH_KEEP_MEMBERSHIP=1 keeps an existing membership and
 // lets join report already-member instead.
 const keepMembership = process.env.CLICKTHROUGH_KEEP_MEMBERSHIP === '1'
@@ -298,7 +300,7 @@ test('AO clickthrough on the Dev runtime', async ({page, browser}) => {
   notes.push(
     keepMembership
       ? 'Membership: CLICKTHROUGH_KEEP_MEMBERSHIP=1 - the leave step was not run, so join may report already-member and the join flow may not have been exercised.'
-      : 'Membership: leave-then-join - the run leaves ao-dev-test first (if a member) so the join flow is exercised on this run.',
+      : `Membership: leave-then-join - the run leaves ${COMMUNITY_ID} first (if a member) so the join flow is exercised on this run.`,
   )
   const postText = `Clickthrough ${runId}`
 
@@ -352,7 +354,7 @@ test('AO clickthrough on the Dev runtime', async ({page, browser}) => {
         }
         return {
           reason:
-            'left through POST /app/communities/ao-dev-test/leave (the app has no leave UI)',
+            `left through POST /app/communities/${COMMUNITY_ID}/leave (the app has no leave UI)`,
         }
       },
     ],
@@ -371,7 +373,7 @@ test('AO clickthrough on the Dev runtime', async ({page, browser}) => {
         await joinScreen.or(holding).first().waitFor()
         if (await holding.isVisible()) {
           notes.push(
-            'The Join button on the community home opens the holding sheet ("Joining isn’t open yet", JoinConsentEntry); the join itself went through the app’s join screen at /c/ao-dev-test/join.',
+            `The Join button on the community home opens the holding sheet ("Joining isn’t open yet", JoinConsentEntry); the join itself went through the app’s join screen at /c/${COMMUNITY_ID}/join.`,
           )
           await page.getByRole('button', {name: 'Not now'}).first().click()
           await page.goto(`/c/${COMMUNITY_ID}/join`)
